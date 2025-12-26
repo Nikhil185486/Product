@@ -1,0 +1,30 @@
+version: "3.9"
+
+services:
+
+  app1:
+    build:
+      context: ./app1
+      dockerfile: Dockerfile
+    container_name: app1
+    ports:
+      - "8001:8000"
+    restart: always
+
+  app2:
+    build:
+      context: ./app2
+      dockerfile: Dockerfile
+    container_name: app2
+    ports:
+      - "8002:8000"
+    restart: always
+
+  app3:
+    build:
+      context: ./app3
+      dockerfile: Dockerfile
+    container_name: app3
+    ports:
+      - "8003:8000"
+    restart: always
